@@ -22,7 +22,7 @@
 | Проект | Что внутри |
 | :-- | :-- |
 | [BookingBot](https://github.com/Maksim822633/BookingBot) | Telegram-бот записи, перенос, напоминания, панель администратора |
-| ShopBot | В разработке |
+| [ShopBot](https://github.com/Maksim822633/ShopBot) | Telegram-магазин: каталог, корзина, заказы, остатки и уведомления |
 
 </details>
 
