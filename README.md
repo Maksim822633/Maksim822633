@@ -46,6 +46,16 @@
 
 </details>
 
+<details>
+<summary><strong>📁 05 · Автоматизация и интеграции</strong> — 2 проекта</summary>
+
+| Проект | Что внутри |
+| :-- | :-- |
+| [DataFlow](https://github.com/Maksim822633/DataFlow) | Обработка CSV/XLSX: нормализация, валидация, дубликаты и отчёты |
+| [ConnectHub](https://github.com/Maksim822633/ConnectHub) | Python API и тестовая CRM: очередь событий, повторы и синхронизация статусов |
+
+</details>
+
 ---
 
 **Стек:** Python · C++ · JavaScript · TypeScript · React · SQLite · Git · 3D

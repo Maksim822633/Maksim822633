@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
   <title id="title">Максим — портфолио разработчика</title>
-  <desc id="description">Разработка программного обеспечения, автоматизация и 3D. Сайты, боты, игры и 3D-модели.</desc>
+  <desc id="description">Разработка программного обеспечения, автоматизация и 3D. Сайты, боты, игры, 3D-модели и автоматизация.</desc>
   <defs>
     <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
       <stop stop-color="#101829"/>
@@ -24,34 +24,41 @@
     <text x="54" y="211" font-size="27" font-weight="600" fill="#e1e9fa">Разработка ПО · автоматизация · 3D</text>
     <text x="54" y="253" font-size="18" fill="#9eb2cc">Maksim822633 / GitHub</text>
     <text x="54" y="296" font-size="14" font-weight="600" letter-spacing="2.3" fill="#7d94b6">КОД · ИНТЕРФЕЙСЫ · ИНТЕРАКТИВНЫЕ ПРОЕКТЫ</text>
-    <g transform="translate(812,28)">
-      <rect width="334" height="68" rx="14" fill="#212f4b" stroke="#3b5273"/>
-      <rect width="5" height="68" rx="2.5" fill="#54d8e9"/>
-      <path d="M21 19h23l6 7h30v24H21z" fill="#54d8e9" opacity=".14" stroke="#54d8e9" stroke-width="2"/>
-      <text x="100" y="31" font-size="13" fill="#78d8e7" letter-spacing="2">01</text>
-      <text x="100" y="51" font-size="22" font-weight="600" fill="#f3f6fb">САЙТЫ</text>
+    <g transform="translate(812,21)">
+      <rect width="334" height="54" rx="12" fill="#212f4b" stroke="#3b5273"/>
+      <rect width="5" height="54" rx="2.5" fill="#54d8e9"/>
+      <path d="M21 11h23l6 7h30v25H21z" fill="#54d8e9" opacity=".14" stroke="#54d8e9" stroke-width="2"/>
+      <text x="100" y="21" font-size="11" fill="#78d8e7" letter-spacing="2">01</text>
+      <text x="100" y="43" font-size="20" font-weight="600" fill="#f3f6fb">САЙТЫ</text>
     </g>
-    <g transform="translate(812,102)">
-      <rect width="334" height="68" rx="14" fill="#212f4b" stroke="#3b5273"/>
-      <rect width="5" height="68" rx="2.5" fill="#b3eb70"/>
-      <path d="M21 19h23l6 7h30v24H21z" fill="#b3eb70" opacity=".14" stroke="#b3eb70" stroke-width="2"/>
-      <text x="100" y="31" font-size="13" fill="#b3eb70" letter-spacing="2">02</text>
-      <text x="100" y="51" font-size="22" font-weight="600" fill="#f3f6fb">БОТЫ</text>
+    <g transform="translate(812,81)">
+      <rect width="334" height="54" rx="12" fill="#212f4b" stroke="#3b5273"/>
+      <rect width="5" height="54" rx="2.5" fill="#b3eb70"/>
+      <path d="M21 11h23l6 7h30v25H21z" fill="#b3eb70" opacity=".14" stroke="#b3eb70" stroke-width="2"/>
+      <text x="100" y="21" font-size="11" fill="#b3eb70" letter-spacing="2">02</text>
+      <text x="100" y="43" font-size="20" font-weight="600" fill="#f3f6fb">БОТЫ</text>
     </g>
-    <g transform="translate(812,176)">
-      <rect width="334" height="68" rx="14" fill="#212f4b" stroke="#3b5273"/>
-      <rect width="5" height="68" rx="2.5" fill="#c6a9f6"/>
-      <path d="M21 19h23l6 7h30v24H21z" fill="#c6a9f6" opacity=".14" stroke="#c6a9f6" stroke-width="2"/>
-      <rect x="45" y="36" width="17" height="12" rx="3" fill="#c6a9f6"/><path d="M49 36v-4a4.5 4.5 0 0 1 9 0v4" stroke="#c6a9f6" fill="none" stroke-width="2"/>
-      <text x="100" y="31" font-size="13" fill="#c6a9f6" letter-spacing="2">03</text>
-      <text x="100" y="51" font-size="22" font-weight="600" fill="#f3f6fb">ИГРЫ</text>
+    <g transform="translate(812,141)">
+      <rect width="334" height="54" rx="12" fill="#212f4b" stroke="#3b5273"/>
+      <rect width="5" height="54" rx="2.5" fill="#c6a9f6"/>
+      <path d="M21 11h23l6 7h30v25H21z" fill="#c6a9f6" opacity=".14" stroke="#c6a9f6" stroke-width="2"/>
+      <rect x="45" y="29" width="17" height="12" rx="3" fill="#c6a9f6"/><path d="M49 29v-4a4.5 4.5 0 0 1 9 0v4" stroke="#c6a9f6" fill="none" stroke-width="2"/>
+      <text x="100" y="21" font-size="11" fill="#c6a9f6" letter-spacing="2">03</text>
+      <text x="100" y="43" font-size="20" font-weight="600" fill="#f3f6fb">ИГРЫ</text>
     </g>
-    <g transform="translate(812,250)">
-      <rect width="334" height="68" rx="14" fill="#212f4b" stroke="#3b5273"/>
-      <rect width="5" height="68" rx="2.5" fill="#f3b86e"/>
-      <path d="M21 19h23l6 7h30v24H21z" fill="#f3b86e" opacity=".14" stroke="#f3b86e" stroke-width="2"/>
-      <text x="100" y="31" font-size="13" fill="#f3b86e" letter-spacing="2">04</text>
-      <text x="100" y="51" font-size="22" font-weight="600" fill="#f3f6fb">3D-МОДЕЛИ</text>
+    <g transform="translate(812,201)">
+      <rect width="334" height="54" rx="12" fill="#212f4b" stroke="#3b5273"/>
+      <rect width="5" height="54" rx="2.5" fill="#f3b86e"/>
+      <path d="M21 11h23l6 7h30v25H21z" fill="#f3b86e" opacity=".14" stroke="#f3b86e" stroke-width="2"/>
+      <text x="100" y="21" font-size="11" fill="#f3b86e" letter-spacing="2">04</text>
+      <text x="100" y="43" font-size="20" font-weight="600" fill="#f3f6fb">3D-МОДЕЛИ</text>
+    </g>
+    <g transform="translate(812,261)">
+      <rect width="334" height="54" rx="12" fill="#212f4b" stroke="#3b5273"/>
+      <rect width="5" height="54" rx="2.5" fill="#91bdf6"/>
+      <path d="M21 11h23l6 7h30v25H21z" fill="#91bdf6" opacity=".14" stroke="#91bdf6" stroke-width="2"/>
+      <text x="100" y="21" font-size="11" fill="#91bdf6" letter-spacing="2">05</text>
+      <text x="100" y="43" font-size="19" font-weight="600" fill="#f3f6fb">АВТОМАТИЗАЦИЯ</text>
     </g>
   </g>
 </svg>
