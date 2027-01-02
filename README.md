@@ -33,6 +33,19 @@
 
 </details>
 
+<details>
+<summary><strong>📁 04 · 3D-модели</strong> — 5 проектов</summary>
+
+| Проект | Что внутри |
+| :-- | :-- |
+| [AXIOM M-04](https://github.com/Maksim822633/AXIOM-M04) | Робот-инспектор: детализация, движения и испытательные сцены |
+| [RELIC Vault](https://github.com/Maksim822633/RELIC-Vault) | Игровой сундук: замки, артикуляция и три локации |
+| [FORGE S-01](https://github.com/Maksim822633/FORGE-S01) | Концепт станции для армрестлинга: механика и окружения |
+| [ORION S-06](https://github.com/Maksim822633/ORION-S06) | Исследовательский звездолёт: посадочные опоры и анимации |
+| [NORD Living](https://github.com/Maksim822633/NORD-Living) | Коллекция мебели: пять предметов, отделка и интерьер |
+
+</details>
+
 ---
 
 **Стек:** Python · C++ · JavaScript · TypeScript · React · SQLite · Git · 3D
