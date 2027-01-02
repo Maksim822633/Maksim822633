@@ -47,12 +47,15 @@
 </details>
 
 <details>
-<summary><strong>📁 05 · Автоматизация и интеграции</strong> — 2 проекта</summary>
+<summary><strong>📁 05 · Технические проекты</strong> — 5 проектов</summary>
 
 | Проект | Что внутри |
 | :-- | :-- |
 | [DataFlow](https://github.com/Maksim822633/DataFlow) | Обработка CSV/XLSX: нормализация, валидация, дубликаты и отчёты |
 | [ConnectHub](https://github.com/Maksim822633/ConnectHub) | Python API и тестовая CRM: очередь событий, повторы и синхронизация статусов |
+| [DeployLab](https://github.com/Maksim822633/DeployLab) | Локальные релизы: healthcheck, откат, Docker и CI |
+| [BugFix Lab](https://github.com/Maksim822633/BugFix-Lab) | Исправление ошибок Python, регрессии и замеры |
+| [QA Studio](https://github.com/Maksim822633/QA-Studio) | Автотесты, ручной чек-лист и исправление дефектов |
 
 </details>
 
